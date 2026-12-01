@@ -1,0 +1,16 @@
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
+git clone https://github.com/N3245/Jenkins-job.git
+# Edit Customer.docx, then save it.
+git add Customer.docx
+git commit -m "Update Customer.docx"
+git push -u origin customer-update
+git switch master
+git pull origin master
+git switch -c customer-update
+
+# Edit Customer.docx, then save it.
+git add Customer.docx
+git commit -m "Update Customer.docx"
+git push -u origin customer-update
